@@ -1,6 +1,6 @@
 # digital-literacy-portfolio
 
-Hi, I'm Yin Vicheth.
+## Hi, I'm Yin Vicheth.
 
 ## What I Learned
 - **🔎 Information Literacy:** Spot real vs. fake info.
